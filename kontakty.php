@@ -37,6 +37,7 @@ include 'includes/header.php';
               <?= htmlspecialchars($s['address_city']) ?><br>
               <?= htmlspecialchars(tf($s, 'address_country')) ?>
             </address>
+            <a href="<?= htmlspecialchars(elMapUrl($s)) ?>" target="_blank" rel="noopener" style="display:inline-block;margin-top:.4rem;color:var(--burgundy);text-decoration:underline;font-size:.9rem;"><?= htmlspecialchars(t('contact_show_map')) ?> →</a>
           </div>
         </div>
 
@@ -73,6 +74,20 @@ include 'includes/header.php';
             <div class="contact-info__value"><?= htmlspecialchars($s['databox']) ?></div>
           </div>
         </div>
+
+        <?php if ($s['social_linkedin']): ?>
+        <div class="contact-info__item">
+          <div class="contact-info__icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </div>
+          <div>
+            <div class="contact-info__label">LinkedIn</div>
+            <div class="contact-info__value">
+              <a href="<?= htmlspecialchars($s['social_linkedin']) ?>" target="_blank" rel="noopener">EQUITY LEGAL</a>
+            </div>
+          </div>
+        </div>
+        <?php endif; ?>
 
         <?php if ($s['hours']): ?>
         <div class="contact-info__item">

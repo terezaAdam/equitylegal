@@ -48,6 +48,17 @@ function elSettings(): array {
   return array_merge($defaults, $saved);
 }
 
+// Link to the office on a map: the URL set in the admin, otherwise built from
+// the coordinates, otherwise from the address, so the link always works.
+function elMapUrl(array $s): string {
+  if (!empty($s['map_url'])) return $s['map_url'];
+  if (!empty($s['map_lat']) && !empty($s['map_lng'])) {
+    return 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode(trim($s['map_lat']) . ',' . trim($s['map_lng']));
+  }
+  $addr = trim(($s['company_name'] ?? '') . ', ' . ($s['address_street'] ?? '') . ', ' . ($s['address_city'] ?? ''), ', ');
+  return 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode($addr);
+}
+
 // Editable text/image blocks for the main pages, with safe defaults matching
 // the site's original hardcoded copy so nothing breaks if a field is empty.
 function elPage(string $page): array {
