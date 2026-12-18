@@ -275,9 +275,9 @@ function elMetaDict(): array {
       'de' => 'Anwaltskanzlei EQUITY LEGAL',
     ],
     'default_desc' => [
-      'cs' => 'Prémiové právní poradenství a zastupování. Praha, mezinárodní právo, více jak 15 let zkušeností.',
-      'en' => 'Premium legal advice and representation. Prague, international law, more than 15 years of experience.',
-      'de' => 'Erstklassige Rechtsberatung und Vertretung. Prag, internationales Recht, mehr als 15 Jahre Erfahrung.',
+      'cs' => 'Prémiové právní poradenství a zastupování. Praha, mezinárodní právo, více jak 20 let zkušeností.',
+      'en' => 'Premium legal advice and representation. Prague, international law, more than 20 years of experience.',
+      'de' => 'Erstklassige Rechtsberatung und Vertretung. Prag, internationales Recht, mehr als 20 Jahre Erfahrung.',
     ],
     'home_title' => [
       'cs' => 'Advokátní kancelář EQUITY LEGAL – Vaše právo, náš závazek',
@@ -285,9 +285,9 @@ function elMetaDict(): array {
       'de' => 'Anwaltskanzlei EQUITY LEGAL – Ihr Recht, unser Engagement',
     ],
     'home_desc' => [
-      'cs' => 'EQUITY LEGAL – prémiové právní poradenství s více jak 15letou zkušeností. Obchodní právo, nemovitosti, trestní právo, mezinárodní právo. Praha, Vinohrady.',
-      'en' => 'EQUITY LEGAL – premium legal advice with over 15 years of experience. Commercial law, property, criminal law, international law. Prague, Vinohrady.',
-      'de' => 'EQUITY LEGAL – erstklassige Rechtsberatung mit mehr als 15 Jahren Erfahrung. Handelsrecht, Immobilien, Strafrecht, internationales Recht. Prag, Vinohrady.',
+      'cs' => 'EQUITY LEGAL – prémiové právní poradenství s více jak 20letou zkušeností. Obchodní právo, nemovitosti, trestní právo, mezinárodní právo. Praha, Vinohrady.',
+      'en' => 'EQUITY LEGAL – premium legal advice with over 20 years of experience. Commercial law, property, criminal law, international law. Prague, Vinohrady.',
+      'de' => 'EQUITY LEGAL – erstklassige Rechtsberatung mit mehr als 20 Jahren Erfahrung. Handelsrecht, Immobilien, Strafrecht, internationales Recht. Prag, Vinohrady.',
     ],
     'sluzby_title' => [
       'cs' => 'Právní služby – EQUITY LEGAL',

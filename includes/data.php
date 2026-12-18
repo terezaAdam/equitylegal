@@ -41,7 +41,7 @@ function elSettings(): array {
     'social_youtube' => 'https://www.youtube.com/@EquityLegal-z1r',
     'social_linkedin'=> '',
     'social_facebook'=> '',
-    'footer_text'    => 'Prémiové právní poradenství a zastupování s více jak 15letou zkušeností. Individuální přístup ke každému klientovi.',
+    'footer_text'    => 'Prémiové právní poradenství a zastupování s více jak 20letou zkušeností. Individuální přístup ke každému klientovi.',
     'bar_membership' => 'Člen České advokátní komory',
   ];
   $saved = elReadJson('settings.json');
